@@ -1,0 +1,3 @@
+[submodule "spanner-docs-mirror"]
+	path = spanner-docs-mirror
+	url = https://github.com/apstndb/spanner-docs-mirror.git
